@@ -136,8 +136,11 @@
 
 <i>"Consistency is the key to growth. Keep learning, keep building!"</i>
 
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10111F,50:8B5CF6,100:38BDF8&height=100&section=footer" width="100%"/>
-
+```html
+<div align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=rect&color=0:10111F,50:292044,100:8B5CF6&height=90&section=footer"
+    width="100%"
+  />
 </div>
+```
